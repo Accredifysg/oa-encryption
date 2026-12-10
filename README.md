@@ -15,7 +15,7 @@ This library is used for encrypting OpenAttestation files when they are being tr
 To install OpenAttestation (Encryption) on your local machine, run the command below:
 
 ```bash
-npm i @accredifysg/oa-encryption
+npm i @accredify/oa-encryption
 ```
 
 Node.js 22 or newer is required. The package is published as CommonJS (ES2022) with TypeScript type declarations included.
@@ -33,7 +33,7 @@ The following shows a code example which will encrypt a document.
 >**Note:** When you run it, be sure to use different values.
 
 ```javascript
-const { encryptString } = require("@accredifysg/oa-encryption");
+const { encryptString } = require("@accredify/oa-encryption");
 
 const document = {
   version: "https://schema.openattestation.com/2.0/schema.json",
@@ -88,7 +88,7 @@ The following shows a code example which will decrypt a document that was encryp
 >**Note:** When you run it, be sure to use different values.
 
 ```javascript
-const { decryptString } = require("@accredifysg/oa-encryption");
+const { decryptString } = require("@accredify/oa-encryption");
 
 const encryptedDocument = {
   cipherText:
