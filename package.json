@@ -1,5 +1,5 @@
 {
-  "name": "@accredifysg/oa-encryption",
+  "name": "@accredify/oa-encryption",
   "description": "Shared library for managing oa encrypted file transfers",
   "license": "MIT",
   "repository": "Accredifysg/oa-encryption",
