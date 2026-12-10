@@ -27,6 +27,7 @@ jobs:
       contents: write # create the GitHub release and tag
       issues: write # comment on released issues
       pull-requests: write # comment on released pull requests
+      id-token: write # npm trusted publishing (OIDC), no stored npm token
     steps:
       - uses: actions/checkout@v7
         with:
@@ -40,4 +41,3 @@ jobs:
       - run: npx semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
