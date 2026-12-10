@@ -1,0 +1,17 @@
+on:
+  pull_request:
+    types: [ opened, reopened, synchronize ]
+
+name: "Pull Requests"
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests
+    uses: ./.github/workflows/tests.yml
+
+  linters:
+    name: Linters
+    uses: ./.github/workflows/linters.yml

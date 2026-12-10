@@ -1,18 +1,15 @@
 {
   "compilerOptions": {
-    "outDir": "dist/ts",
-    "target": "esnext",
-    "module": "esnext",
-    "moduleResolution": "node",
-    "jsx": "react",
+    "target": "es2022",
+    "module": "nodenext",
     "strict": true,
-    "declaration": true,
     "noFallthroughCasesInSwitch": true,
     "noImplicitReturns": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "stripInternal": true,
-    "resolveJsonModule": true,
-    "allowSyntheticDefaultImports": true
-  }
+    "erasableSyntaxOnly": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "include": ["src"]
 }
